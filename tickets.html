@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tickets - Maluti Mountain Festival</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="inner-page">
+
+<!-- ── NAV ── -->
+<nav>
+    <a href="index.html" class="nav-logo">maluti<em>.ls</em></a>
+    <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="programme.html">Programme</a>
+        <a href="tickets.html" class="active">Tickets</a>
+        <a href="contact.html">Contact</a>
+    </div>
+</nav>
+
+<!-- ── PAGE BANNER ── -->
+<div class="page-banner">
+    <h1>Tickets &amp; Registration</h1>
+    <p>Choose your experience and join us in December</p>
+</div>
+
+<!-- ── CONTENT ── -->
+<div class="container">
+
+    <!-- Ticket Pricing -->
+    <div class="sec-head">
+        <h2>Ticket Pricing</h2>
+    </div>
+    <div class="ticket-row">
+        <div class="ticket-box">
+            <div class="t-type">General Access</div>
+            <div class="t-price"><span class="t-cur">M</span>150</div>
+            <div class="t-per">per day</div>
+            <div class="t-desc">Access to all public stages and the crafts market. Perfect for day visitors wanting to experience the festival atmosphere.</div>
+        </div>
+        <div class="ticket-box vip">
+            <div class="t-type">⭐ VIP Access</div>
+            <div class="t-price"><span class="t-cur">M</span>400</div>
+            <div class="t-per">per day</div>
+            <div class="t-desc">Premium viewing areas, dedicated lounges, priority entry and exclusive meet-and-greet opportunities with performers.</div>
+        </div>
+        <div class="ticket-box">
+            <div class="t-type">International Package</div>
+            <div class="t-price"><span class="t-cur">$</span>50</div>
+            <div class="t-per">full 3-day pass</div>
+            <div class="t-desc">All-inclusive package for international visitors covering all three days plus a welcome kit and guided cultural tour.</div>
+        </div>
+    </div>
+
+    <!-- Registration Form -->
+    <div class="reg-form">
+        <h2>Register Now</h2>
+        <p class="sub">Fill in the form below to secure your tickets for the Maluti Mountain Festival 2026.</p>
+
+        <form>
+            <div class="form-2col">
+                <div class="form-group">
+                    <label for="fname">First Name</label>
+                    <input type="text" id="fname" placeholder="e.g. Thabo" required>
+                </div>
+                <div class="form-group">
+                    <label for="lname">Last Name</label>
+                    <input type="text" id="lname" placeholder="e.g. Mokoena" required>
+                </div>
+            </div>
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" placeholder="your@email.com" required>
+            </div>
+            <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" placeholder="+266 XXXX XXXX">
+            </div>
+            <div class="form-2col">
+                <div class="form-group">
+                    <label for="ticket">Ticket Type</label>
+                    <select id="ticket" required>
+                        <option value="">Select ticket type</option>
+                        <option>General Access – M150/day</option>
+                        <option>VIP Access – M400/day</option>
+                        <option>International Package – $50</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="qty">Number of Tickets</label>
+                    <select id="qty">
+                        <option>1</option>
+                        <option>2</option>
+                        <option>3</option>
+                        <option>4</option>
+                        <option>5+</option>
+                    </select>
+                </div>
+            </div>
+            <div class="form-group">
+                <label for="country">Country of Origin</label>
+                <input type="text" id="country" placeholder="e.g. Lesotho, South Africa, UK ...">
+            </div>
+            <div class="form-group">
+                <label for="msg">Additional Message or Special Requirements</label>
+                <textarea id="msg" placeholder="Dietary needs, accessibility requirements, or any questions..."></textarea>
+            </div>
+            <button type="submit" class="btn-submit">✔ Submit Registration</button>
+        </form>
+    </div>
+</div>
+
+<!-- ── FOOTER ── -->
+<footer>
+    © 2026 <strong>Maluti Mountain Festival</strong> &nbsp;|&nbsp; Semonkong, Lesotho &nbsp;|&nbsp; Visit Lesotho
+</footer>
+
+</body>
+</html>
